@@ -24,4 +24,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "NoteMark"
 include(":app")
- 
+include(":core:domain")
